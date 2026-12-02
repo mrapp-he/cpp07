@@ -6,14 +6,14 @@
 /*   By: mrapp-he <mrapp-he@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/07 17:22:03 by mrapp-he          #+#    #+#             */
-/*   Updated: 2026/10/14 18:27:57 by mrapp-he         ###   ########.fr       */
+/*   Updated: 2026/12/02 02:42:19 by mrapp-he         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "Array.hpp"
 
 template <typename T>
-Array<T>::Array(void) : array(new T[0]), _size(0) {}
+Array<T>::Array(void) : array(NULL), _size(0) {}
 
 template <typename T>
 Array<T>::Array(unsigned int n) : array(new T[n]), _size(n) {}

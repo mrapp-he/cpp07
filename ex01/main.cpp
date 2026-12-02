@@ -15,7 +15,7 @@
 #include "iter.hpp"
 
 void printInt(int &n) {
-	std::cout << n << std::endl;
+	std::cout << n << '\n';
 }
 
 void increment(int &n) {
@@ -23,31 +23,31 @@ void increment(int &n) {
 }
 
 void printString(const std::string &s) {
-	std::cout << s << std::endl;
+	std::cout << s << '\n';
 }
 
 template <typename T>
 void show(T const &x) {
-	std::cout << x << std::endl;
+	std::cout << x << '\n';
 }
 
 int main() {
 	int tab[] = {0, 1, 2, 3, 4};
 	std::size_t len = sizeof(tab) / sizeof(tab[0]);
 
-	std::cout << "original ints:" << std::endl;
+	std::cout << "original ints:" << '\n';
 	iter(tab, len, printInt);
 
 	iter(tab, len, increment);
-	std::cout << "after increment:" << std::endl;
+	std::cout << "after increment:" << '\n';
 	iter(tab, len, printInt);
 
 	std::string arr[] = {"hello", "world", "iter"};
 	std::size_t slen = sizeof(arr) / sizeof(arr[0]);
-	std::cout << "strings:" << std::endl;
+	std::cout << "strings:" << '\n';
 	iter(arr, slen, printString);
 
-	std::cout << "using function template instantiation:" << std::endl;
+	std::cout << "using function template instantiation:" << '\n';
 	iter(tab, len, show<int>);
 
 	const std::string constArr[] = {"const", "array"};
